@@ -1,3 +1,3 @@
-# All the gun van locations in gta5 online
+# Gun Van Locations
 
-List is in output.lua
+Here is a list of all the locations of the gun van. Just like in GTA V Online.
